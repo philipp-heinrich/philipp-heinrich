@@ -1,7 +1,6 @@
 # Hej 👋. 
-I'm Philipp Heinrich, a Data Guy from Hamburg.  <br> 
-I do all things related to data and cloud ☁️ Currently, I'm working as a Senior Cloud Data Architect [@doit.com](https://doit.com/)  <br>
-Very much into coffee ☕ and cycling, occasional runner. <br> 
+Hej, I am a hands-on cloud architect, a seasoned Data & AI specialist, and I have a proven track record in leading distributed high-performing teams. I have a strong background in consultancy across various industries,and proven ability to deliver successful international customer projects. <br> 
+I'm also passionate about cycling and the occasional run. 
 
-I'm always looking for the best coffee in town: 
-[philippp][@][duck.com]
+On a perpetual quest for the finest brew in town. ☕ 
+[hej][@][philippheinrich.de]
